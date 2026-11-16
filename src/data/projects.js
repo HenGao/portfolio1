@@ -186,6 +186,43 @@ export const projects = [
     tags: ['Altium', 'Battery management', 'PCB design', 'Power electronics', 'JLCPCB', 'Team leadership']
   },
   {
+    id: 'rosey',
+    link: '/projects/rosey',
+    name: 'Rosey',
+    subtitle: 'Caretaking robot that watches for falls',
+    category: 'Hardware',
+    status: 'HackUMass, 2026',
+    image: '/rosey/isometric.jpg',
+    images: [
+      { src: '/rosey/isometric.jpg', caption: 'Rosey', alt: 'Rosey robot: black body on a three-wheeled base with a webcam and microphone', fit: 'cover' },
+      { src: '/rosey/cad.png', caption: 'Early assembly CAD in Onshape', alt: 'Early Rosey assembly in Onshape', bg: '#FFFFFF' },
+      { src: '/rosey/electronics.jpg', caption: 'Electronics with the shell off', alt: 'Rosey with its shell off, showing the battery packs, Jetson and wiring', fit: 'cover' }
+    ],
+    demo: { type: 'youtube', src: 'https://youtu.be/XxWGnUJPLTQ', caption: 'Demo video', alt: 'Rosey demo video' },
+    what: [
+      'An <strong>at-home robotic aid for seniors who live alone</strong>. Rosey will follow them around the house, answer questions, remind them when to take their medicine, <strong>automatically detect potential falls</strong>, and finally notify registered emergency contacts if anything dire happens. At the end of the day, Rosey also sends those contacts a <strong>detailed report</strong> of what the senior did. Built by a team of 4 in one weekend at <strong>HackUMass XIV</strong>, UMass Amherst’s hackathon.'
+    ],
+    how: [
+      'Ran <strong>OpenCV</strong> person tracking and fall detection on an <strong>NVIDIA Jetson Orin Nano</strong> with a webcam, so Rosey turns and follows its user.',
+      'Added a hands-free <strong>voice assistant</strong> with an onboard mic and speaker, connected to <strong>Claude</strong> for everyday questions and medication reminders.',
+      'Modeled the chassis in <strong>Onshape</strong> around a <strong>rear-wheel-drive</strong> base: two DC motors and a front caster for tight turns indoors.',
+      'Wired a custom <strong>12 V battery pack</strong> and moved the motor driver from a breadboard to a <strong>protoboard</strong> to stop voltage spikes and misfires.'
+    ],
+    results: [
+      'A <strong>working prototype</strong> that follows its user, talks with them and checks in after a detected fall before alerting family.',
+      'Swapped stepper motors for DC motors mid-hackathon when parts fell through, and redesigned the chassis to fit.'
+    ],
+    links: [
+      { label: 'View on Devpost', href: 'https://devpost.com/software/rosey-u7lc5f' },
+      { label: 'View on GitHub', href: 'https://github.com/oxagonal/rosey' }
+    ],
+    electrical: {
+      headline: 'Jetson brain, 12 V drivetrain',
+      text: 'An <strong>NVIDIA Jetson Orin Nano</strong> runs vision and voice. A custom <strong>12 V series battery pack</strong> powers two <strong>DC drive motors</strong> through a <strong>protoboarded motor driver</strong>, which replaced a breadboard version that caused voltage spikes and misfires.'
+    },
+    tags: ['Jetson Orin Nano', 'OpenCV', 'Claude', 'Onshape', 'DC motors', 'Battery pack', 'Hackathon']
+  },
+  {
     id: 'project-two',
     link: '/projects/project-two',
     name: 'Green Tower',

@@ -163,7 +163,7 @@ const ProjectDetailPage = () => {
     )
   }
 
-  const { name, subtitle, category, status, images = [], what, how, results, electrical, links = [], tags = [] } = project
+  const { name, subtitle, category, status, images = [], demo, what, how, results, electrical, links = [], tags = [] } = project
 
   return (
     <div className="page">
@@ -186,6 +186,15 @@ const ProjectDetailPage = () => {
         </header>
 
         {images.length > 0 && <Gallery key={project.id} images={images} onOpen={setModalItem} />}
+
+        {demo && (
+          <figure className="pd-figure pd-demo">
+            <div className="pd-frame" style={frameStyle(demo)}>
+              <Media item={demo} onOpen={setModalItem} />
+            </div>
+            {demo.caption && <figcaption>{demo.caption}</figcaption>}
+          </figure>
+        )}
 
         <section className="pd-text">
           <TextSection title="What?" items={what} />
