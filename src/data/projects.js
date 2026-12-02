@@ -159,7 +159,9 @@ export const projects = [
     images: [
       { src: '/growver/gallery/IMG_6960.jpg', caption: 'Growver in the field', alt: 'Growver rover', fit: 'cover' },
       { type: 'video', src: '/growver/gallery/growver-drive.mp4', caption: 'Driving', alt: 'Growver driving', fit: 'cover' },
-      { type: 'video', src: '/growver/gallery/digging.mp4', caption: 'Digging a hole for a sapling', alt: 'Growver digging a hole for a sapling', fit: 'cover' }
+      { type: 'video', src: '/growver/gallery/digging.mp4', caption: 'Digging a hole for a sapling', alt: 'Growver digging a hole for a sapling', fit: 'cover' },
+      { src: '/growver/gallery/showcase.jpg', caption: 'Presenting Growver at the Generate showcase', alt: 'Henry at the Generate showcase next to the Growver CAD', fit: 'cover' },
+      { src: '/growver/gallery/battery-pack-held.jpg', caption: 'The finished battery pack', alt: 'Teammate holding the finished Growver battery pack', fit: 'cover' }
     ],
     what: [
       'An <strong>autonomous rover that plants lines of tree saplings</strong>, built by a team of 14 engineers in a three-month cycle.'
@@ -180,7 +182,8 @@ export const projects = [
         { src: '/growver/electrical/schematic.png', caption: 'BMS schematic', alt: 'BMS schematic', bg: '#FFFFFF' },
         { src: '/growver/electrical/bmsv2layout.png', caption: 'Final BMS layout', alt: 'Final BMS PCB layout', bg: '#FFFFFF' },
         { src: '/growver/electrical/bmsv2.png', caption: 'Final BMS render', alt: 'Final BMS board render', bg: '#C8C8C8' },
-        { src: '/growver/electrical/IMG_1192.jpg', caption: 'Assembled BMS', alt: 'Assembled BMS board', fit: 'cover' }
+        { src: '/growver/electrical/IMG_1192.jpg', caption: 'Assembled BMS', alt: 'Assembled BMS board', fit: 'cover' },
+        { src: '/growver/electrical/battery-pack.jpg', caption: '24 V Li-ion pack', alt: '24 V Li-ion battery pack with cells seated in holders, before nickel strip welding', fit: 'cover' }
       ]
     },
     tags: ['Altium', 'Battery management', 'PCB design', 'Power electronics', 'JLCPCB', 'Team leadership']
