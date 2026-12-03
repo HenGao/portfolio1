@@ -16,8 +16,10 @@ export const projects = [
       { src: '/parker.png', caption: 'Industrial design render', alt: 'Oko render: matte black barrel with a blue light ring', fit: 'cover', bg: '#C9CACD' },
       { type: 'video', src: '/parker/vr-demo.mp4', caption: 'Soldering with the tip feed in a VR headset', alt: 'Headset view of the magnified tip feed floating above the bench while soldering a board', fit: 'cover', bg: '#18181B' },
       { type: 'video', src: '/parker/operating-demo.mp4', caption: 'Live view from the barrel camera', alt: 'Live view from the barrel camera while soldering', fit: 'cover', bg: '#18181B' },
-      { type: 'video', src: '/parker/spin-render.mp4', caption: 'Product turntable', alt: 'Turntable render of Oko', bg: '#C9CACD' }
+      { type: 'video', src: '/parker/spin-render.mp4', caption: 'Product turntable', alt: 'Turntable render of Oko', bg: '#C9CACD' },
+      { src: '/parker/oko-dark.jpg', caption: 'KeyShot render', alt: 'KeyShot render of Oko on a dark textured surface under a spotlight', fit: 'cover', bg: '#111113' }
     ],
+    demo: { type: 'youtube', src: 'https://youtu.be/alv0QTpKNKs', caption: 'Demo video', alt: 'Oko demo video' },
     what: [
       'Building <strong>a soldering iron with a camera in the barrel</strong> that looks straight down at the tip, so the joint shows up close, sharp and lit on a <strong>laptop, tablet or VR headset</strong>. No more hunching over a microscope.'
     ],
